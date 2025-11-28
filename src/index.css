@@ -1,0 +1,21 @@
+.light { --bg:#fff; --text:#000; }
+.dark  { --bg:#111; --text:#fff; }
+
+.light, .dark {
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+.theme-btn {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  padding: 8px 14px;
+  background: var(--text);
+  color: var(--bg);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
